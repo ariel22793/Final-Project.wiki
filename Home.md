@@ -10,7 +10,7 @@
 
 ***
 
-## This project is developed as part of the requirements for a final project at the software engineering department - Azrieli College of Engineering, Jerusalem, Israel.
+ This project is developed as part of the requirements for a final project at the software engineering department - Azrieli College of Engineering, Jerusalem, Israel.
 ***
 
 
