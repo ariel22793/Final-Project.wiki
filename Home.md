@@ -1,4 +1,4 @@
-![](https://i.imgur.com/Qu6FHVy.jpg)
+
 # GUI Automation software 
 ***
 ## The project main goal
