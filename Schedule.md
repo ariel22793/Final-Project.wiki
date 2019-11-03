@@ -1,13 +1,11 @@
 
 ### Use Cases
-| | Use Case | Description |
+| | Date | Description |
 | - | -------- | ----------- |
-| 1 | Chatting | This use case (chatting) is the conversation between the client (a victim) and the support rep or admin. |
-| 2 | Login | This use case describes how the admin logs into the website. |
-| 3 | View Profile | View profile describes what the actor can do in his profile. |
-| 4 | Web Entrance | This use case describes the option to get in the website. |
-| 5 | Chat Entrance | This use case describes the option to get in the chat of the website. |
-| 6 | Tell your story | This use case describes the option to get the "Information about the association" page. |
-| 7 | Information about the association and the phenomenon | This use case describes how does a client can share her/his story with other people through the website. |
-
+| 1 | 7.11.19 | First meeting with the project moderator Dr.Erez Yahalomi. |
+| 2 | 30.11.19 | Submit the first report. |
+| 3 | 26.1.20 | Submit the Alfa report. |
+| 4 | 21.3.20 | Submit second semester׳s schedule. |
+| 5 | 26.6.20 | Submit the final report. |
+| 6 | 5-7.7.20 | project final presentation. |
 ***
