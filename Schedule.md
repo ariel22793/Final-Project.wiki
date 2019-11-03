@@ -1,5 +1,5 @@
 
-### Use Cases
+### 
 | | Date | Description |
 | - | -------- | ----------- |
 | 1 | 7.11.19 | First meeting with the project moderator Dr.Erez Yahalomi. |
