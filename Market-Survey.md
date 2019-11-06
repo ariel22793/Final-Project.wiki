@@ -1,6 +1,6 @@
 | Program Name| Description | Advantages | Disadvantages | Price | 
 | - | -------- | ----------- |  ----------- | ----------- |
-|Selenium|a|b|c|d|
-|Sikuli|a|b|c|d|
-|UFT|a|b|c|d|
-|SoupUi|a|b|c|d|
+|Selenium|a|b|* Work only with browsers, no Desktop application support*The program is free to use, So no Help or assistance |Free|
+|Sikuli|a|b|c|Free|
+|UFT|a|b|c|3200$ Rer Year|
+|SoupUi|a|b|c|659$ Per Year|
