@@ -4,4 +4,4 @@
 * [Schedule](https://github.com/ariel22793/Final-Project/wiki/Schedule)
 * [Software Requirements Specification](https://github.com/ariel22793/Final-Project/wiki/Software-Requirements-Specification)
 * [Use Cases and Architecture Diagrams](https://github.com/ariel22793/Final-Project/wiki/Use-Cases-and-Architecture-Diagrams)
-
+* [Team](https://github.com/ariel22793/Final-Project/wiki/Team)
