@@ -10,12 +10,16 @@
 | 6 | 26.1.20 | Submit the Alfa report. |
 | 7 | 21.3.20 | Submit the second semester׳s schedule. |
 | 8 | 28.3.20 | Check algorithm + Test our system on other applications |
-|9 | 12.4.20 | The GUI to our software is complete |
+| 9 | 12.4.20 | The GUI to our software is complete |
 | 10 | 20.4.20 | Check algorithm + Test our system on other applications |
-| 11 | 20.5.20 | Send the software to Tom's co-workers |
-| 12 | 15.5.20 | Submit the Beta report. |
-| 13 | 5.6.20 | Deadline for making change.|
-| 14 | 6.6.20 | Final fixes, debuting and GUI changes.|
-| 15 | 26.6.20 | Submit the final report. |
-| 16 | 5-7.7.20 | project final presentation. |
+| 11 | 25.4.20 | Send the software to Tom's co-workers |
+| 12 | 3.5.20 | New Feature - Grid (Works with all screen resolutions) |
+| 13 | 11.5.20 | New Feature - log. |
+| 14 | 14.5.20 | New Feature - Mail Exception sender. |
+| 15 | 15.5.20 | Submit the Beta report. |
+| 16 | 19.5.20 | New feature - Scan Function. |
+| 17 | 10.6.20 | Deadline for making change.|
+| 18 | 11.6.20 | Final fixes, debuting and GUI changes.|
+| 19 | 26.6.20 | Submit the final report. |
+| 20 | 5-7.7.20 | project final presentation. |
 ***
