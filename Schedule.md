@@ -19,7 +19,7 @@
 | 15 | 15.5.20 | Submit the Beta report. |
 | 16 | 19.5.20 | New feature - Scan Function. |
 | 17 | 10.6.20 | Deadline for making change.|
-| 18 | 11.6.20 | Final fixes, debuting and GUI changes.|
+| 18 | 11.6.20 | Final fixes, debugging and GUI changes.|
 | 19 | 26.6.20 | Submit the final report. |
 | 20 | 5-7.7.20 | project final presentation. |
 ***
