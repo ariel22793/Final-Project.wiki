@@ -32,8 +32,9 @@
 | 15 | 14.5.20 | New Feature - Mail Exception sender. |
 | 16 | 15.5.20 | Submit the Beta report. |
 | 17 | 19.5.20 | New feature - Scan Function. |
-| 18 | 10.6.20 | Deadline for making change.|
-| 19 | 11.6.20 | Final fixes, debugging and GUI changes.|
-| 20 | 26.6.20 | Submit the final report. |
-| 21 | 5-7.7.20 | project final presentation. |
+| 18 | 21.5.20 | New features - Move-mouse-to function and exit function.|
+| 19 | 10.6.20 | Deadline for making change.|
+| 20 | 11.6.20 | Final fixes, debugging and GUI changes.|
+| 21 | 26.6.20 | Submit the final report. |
+| 22 | 5-7.7.20 | project final presentation. |
 ***
