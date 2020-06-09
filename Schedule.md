@@ -21,6 +21,6 @@
 | 18 | 21.5.20 | New features - Move-mouse-to function and exit function.|
 | 19 | 10.6.20 | Deadline for making change.|
 | 20 | 11.6.20 | Final fixes, debugging and GUI changes.|
-| 21 | 26.6.20 | Submit the final report. |
-| 22 | 5-7.7.20 | project final presentation. |
+| 21 | 10.7.20 | Submit the final report. |
+| 22 | 19-21.7.20 | project final presentation. |
 ***
