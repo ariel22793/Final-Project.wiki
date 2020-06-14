@@ -20,7 +20,8 @@
 | 17 | 19.5.20 | New feature - Scan Function. |
 | 18 | 21.5.20 | New features - Move-mouse-to function and exit function.|
 | 19 | 10.6.20 | Deadline for making change.|
-| 20 | 11.6.20 | Final fixes, debugging and GUI changes.|
-| 21 | 10.7.20 | Submit the final report. |
-| 22 | 19-21.7.20 | project final presentation. |
+| 20 | 9.6.20 | Final report - Sending a preliminary version to Dr.Noa|
+| 21 | 11.6.20 | Final fixes, debugging and GUI changes.|
+| 22 | 10.7.20 | Submit the final report. |
+| 23 | 19-21.7.20 | project final presentation. |
 ***
