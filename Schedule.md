@@ -22,6 +22,7 @@
 | 19 | 10.6.20 | Deadline for making change.|
 | 20 | 9.6.20 | Final report - Sending a preliminary version to Dr.Noa|
 | 21 | 11.6.20 | Final fixes, debugging and GUI changes.|
-| 22 | 10.7.20 | Submit the final report. |
+| 23 | 10.7.20 | Zoom meeting with Dr.Noa Cohen. |
+| 24 | 10.7.20 | Submit the final report. |
 | 23 | 19-21.7.20 | project final presentation. |
 ***
